@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,129 · **Forks**: 336 · **Open issues**: 1,089 · **Contributors**: 133
+- **Stars**: 9,133 · **Forks**: 336 · **Open issues**: 1,089 · **Contributors**: 133
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 18 | 5 | 2 | 4 | 29 |
-| last60d | 2026-09-29 | 2 | 25 | 6 | 3 | 7 | 56 |
-| 90d | 2026-08-30 | 2 | 27 | 6 | 3 | 8 | 59 |
-| last180d | 2026-06-01 | 2 | 28 | 9 | 17 | 14 | 59 |
-| 360d | 2025-12-03 | 2 | 46 | 12 | 54 | 31 | 89 |
-| last720d | 2024-12-08 | 3 | 73 | 16 | 122 | 62 | 218 |
+| 30d | 2026-10-30 | 1 | 18 | 5 | 2 | 4 | 26 |
+| last60d | 2026-09-30 | 2 | 25 | 6 | 3 | 7 | 54 |
+| 90d | 2026-08-31 | 2 | 27 | 6 | 3 | 8 | 59 |
+| last180d | 2026-06-02 | 2 | 28 | 9 | 17 | 14 | 59 |
+| 360d | 2025-12-04 | 2 | 46 | 12 | 53 | 31 | 89 |
+| last720d | 2024-12-09 | 3 | 73 | 16 | 122 | 62 | 218 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for paru lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:43:29Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:15:22Z._
