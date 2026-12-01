@@ -26,11 +26,11 @@ x install paru
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.9 / 10**
+总评分: **4.2 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 1/13 approved changesets -- score normalized to 0
+- **Code-Review** (3/10) — Found 4/12 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -47,7 +47,7 @@ x install paru
 
 ## 流行度
 
-- **Star**: 9,138 · **Fork**: 337 · **开放 issue**: 1,090 · **贡献者**: 133
+- **Star**: 9,144 · **Fork**: 337 · **开放 issue**: 1,090 · **贡献者**: 133
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install paru
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 18 | 5 | 2 | 5 | 26 |
-| last60d | 2026-10-01 | 2 | 25 | 6 | 3 | 8 | 54 |
-| 90d | 2026-09-01 | 2 | 27 | 6 | 3 | 9 | 59 |
-| last180d | 2026-06-03 | 2 | 28 | 9 | 17 | 15 | 59 |
-| 360d | 2025-12-05 | 2 | 46 | 12 | 53 | 32 | 89 |
-| last720d | 2024-12-10 | 3 | 73 | 16 | 122 | 63 | 218 |
+| 30d | 2026-11-01 | 1 | 18 | 4 | 2 | 5 | 26 |
+| last60d | 2026-10-02 | 2 | 25 | 5 | 3 | 8 | 54 |
+| 90d | 2026-09-02 | 2 | 27 | 6 | 3 | 9 | 59 |
+| last180d | 2026-06-04 | 2 | 28 | 9 | 17 | 15 | 59 |
+| 360d | 2025-12-06 | 2 | 46 | 12 | 53 | 32 | 89 |
+| last720d | 2024-12-11 | 3 | 73 | 16 | 122 | 63 | 218 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ paru 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:46:54Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:26:46Z._

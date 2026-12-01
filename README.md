@@ -26,11 +26,11 @@ Total: **15,594** lines of code across **46** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.9 / 10**
+Overall score: **4.2 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 1/13 approved changesets -- score normalized to 0
+- **Code-Review** (3/10) — Found 4/12 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,138 · **Forks**: 337 · **Open issues**: 1,090 · **Contributors**: 133
+- **Stars**: 9,144 · **Forks**: 337 · **Open issues**: 1,090 · **Contributors**: 133
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 18 | 5 | 2 | 5 | 26 |
-| last60d | 2026-10-01 | 2 | 25 | 6 | 3 | 8 | 54 |
-| 90d | 2026-09-01 | 2 | 27 | 6 | 3 | 9 | 59 |
-| last180d | 2026-06-03 | 2 | 28 | 9 | 17 | 15 | 59 |
-| 360d | 2025-12-05 | 2 | 46 | 12 | 53 | 32 | 89 |
-| last720d | 2024-12-10 | 3 | 73 | 16 | 122 | 63 | 218 |
+| 30d | 2026-11-01 | 1 | 18 | 4 | 2 | 5 | 26 |
+| last60d | 2026-10-02 | 2 | 25 | 5 | 3 | 8 | 54 |
+| 90d | 2026-09-02 | 2 | 27 | 6 | 3 | 9 | 59 |
+| last180d | 2026-06-04 | 2 | 28 | 9 | 17 | 15 | 59 |
+| 360d | 2025-12-06 | 2 | 46 | 12 | 53 | 32 | 89 |
+| last720d | 2024-12-11 | 3 | 73 | 16 | 122 | 63 | 218 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for paru lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:46:53Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:26:45Z._
