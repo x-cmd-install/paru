@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 21 | 9 | 3 | 2 | 28 |
-| last60d | 2026-10-11 | 2 | 31 | 9 | 6 | 4 | 72 |
-| 90d | 2026-09-11 | 2 | 34 | 9 | 7 | 6 | 79 |
-| last180d | 2026-06-13 | 2 | 35 | 11 | 17 | 10 | 79 |
-| 360d | 2025-12-15 | 2 | 53 | 15 | 56 | 26 | 108 |
-| last720d | 2024-12-20 | 3 | 76 | 16 | 127 | 55 | 243 |
+| 30d | 2026-11-11 | 1 | 15 | 9 | 3 | 2 | 28 |
+| last60d | 2026-10-12 | 2 | 31 | 9 | 6 | 4 | 72 |
+| 90d | 2026-09-12 | 2 | 34 | 9 | 7 | 6 | 79 |
+| last180d | 2026-06-14 | 2 | 34 | 11 | 17 | 10 | 79 |
+| 360d | 2025-12-16 | 2 | 53 | 15 | 56 | 25 | 108 |
+| last720d | 2024-12-21 | 3 | 76 | 16 | 127 | 55 | 243 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for paru lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:57:39Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:09:53Z._
