@@ -24,16 +24,6 @@ Total: **16,418** lines of code across **46** files in the top 5 languages.
 | Bitbake | 64 | 36 | 13 | 4 |
 | Python | 38 | 0 | 5 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.2 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (3/10) — Found 4/12 approved changesets -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/Morganamilo/paru>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 7 | 10 | 2 | 1 | 17 |
-| last60d | 2026-10-19 | 2 | 31 | 11 | 5 | 4 | 72 |
-| 90d | 2026-09-19 | 2 | 34 | 11 | 7 | 5 | 78 |
-| last180d | 2026-06-21 | 2 | 34 | 13 | 16 | 10 | 79 |
-| 360d | 2025-12-23 | 2 | 51 | 17 | 52 | 23 | 106 |
-| last720d | 2024-12-28 | 3 | 74 | 18 | 127 | 54 | 229 |
+| 30d | 2026-11-19 | 0 | 7 | 10 | 2 | 1 | 17 |
+| last60d | 2026-10-20 | 2 | 31 | 11 | 5 | 4 | 72 |
+| 90d | 2026-09-20 | 2 | 33 | 11 | 7 | 5 | 78 |
+| last180d | 2026-06-22 | 2 | 34 | 13 | 16 | 10 | 79 |
+| 360d | 2025-12-24 | 2 | 51 | 17 | 52 | 23 | 106 |
+| last720d | 2024-12-29 | 3 | 74 | 18 | 126 | 54 | 227 |
 
 ## Release assets
 
@@ -81,4 +71,4 @@ Install metadata for paru lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:07:46Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:20:06Z._
