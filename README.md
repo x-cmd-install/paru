@@ -47,12 +47,12 @@ Total: **16,418** lines of code across **46** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 6 | 10 | 2 | 1 | 17 |
-| last60d | 2026-10-21 | 2 | 31 | 11 | 5 | 5 | 72 |
-| 90d | 2026-09-21 | 2 | 33 | 11 | 7 | 6 | 78 |
-| last180d | 2026-06-23 | 2 | 34 | 13 | 16 | 11 | 79 |
-| 360d | 2025-12-25 | 2 | 51 | 17 | 52 | 24 | 106 |
-| last720d | 2024-12-30 | 3 | 74 | 18 | 126 | 55 | 227 |
+| 30d | 2026-11-21 | 0 | 6 | 10 | 2 | 1 | 13 |
+| last60d | 2026-10-22 | 2 | 31 | 11 | 5 | 5 | 67 |
+| 90d | 2026-09-22 | 2 | 33 | 11 | 7 | 6 | 76 |
+| last180d | 2026-06-24 | 2 | 34 | 13 | 15 | 11 | 79 |
+| 360d | 2025-12-26 | 2 | 51 | 17 | 52 | 24 | 105 |
+| last720d | 2024-12-31 | 3 | 74 | 18 | 126 | 55 | 227 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for paru lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:58:24Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:42:40Z._
