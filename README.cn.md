@@ -24,6 +24,16 @@ x install paru
 | Bitbake | 64 | 36 | 13 | 4 |
 | Python | 38 | 0 | 5 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.2 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (3/10) — Found 4/12 approved changesets -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/Morganamilo/paru>
@@ -37,7 +47,7 @@ x install paru
 
 ## 流行度
 
-- **Star**: 9,181 · **Fork**: 341 · **开放 issue**: 1,092 · **贡献者**: 135
+- **Star**: 9,187 · **Fork**: 341 · **开放 issue**: 1,092 · **贡献者**: 135
 
 ## 累计统计
 
@@ -47,12 +57,12 @@ x install paru
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 5 | 10 | 2 | 1 | 13 |
-| last60d | 2026-10-24 | 2 | 31 | 12 | 5 | 5 | 67 |
-| 90d | 2026-09-24 | 2 | 33 | 12 | 7 | 6 | 76 |
-| last180d | 2026-06-26 | 2 | 34 | 14 | 14 | 10 | 79 |
-| 360d | 2025-12-28 | 2 | 51 | 18 | 52 | 23 | 105 |
-| last720d | 2025-01-02 | 3 | 74 | 19 | 125 | 54 | 226 |
+| 30d | 2026-11-24 | 0 | 4 | 10 | 2 | 1 | 13 |
+| last60d | 2026-10-25 | 2 | 31 | 12 | 5 | 5 | 67 |
+| 90d | 2026-09-25 | 2 | 33 | 12 | 7 | 6 | 76 |
+| last180d | 2026-06-27 | 2 | 34 | 14 | 14 | 10 | 79 |
+| 360d | 2025-12-29 | 2 | 51 | 18 | 52 | 22 | 105 |
+| last720d | 2025-01-03 | 3 | 74 | 19 | 125 | 54 | 226 |
 
 ## Release 资产
 
@@ -71,4 +81,4 @@ paru 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:46:51Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:11:20Z._

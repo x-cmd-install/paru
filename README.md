@@ -24,6 +24,16 @@ Total: **16,418** lines of code across **46** files in the top 5 languages.
 | Bitbake | 64 | 36 | 13 | 4 |
 | Python | 38 | 0 | 5 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.2 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (3/10) — Found 4/12 approved changesets -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/Morganamilo/paru>
@@ -37,7 +47,7 @@ Total: **16,418** lines of code across **46** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,181 · **Forks**: 341 · **Open issues**: 1,092 · **Contributors**: 135
+- **Stars**: 9,187 · **Forks**: 341 · **Open issues**: 1,092 · **Contributors**: 135
 
 ## Totals (cumulative)
 
@@ -47,12 +57,12 @@ Total: **16,418** lines of code across **46** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 5 | 10 | 2 | 1 | 13 |
-| last60d | 2026-10-24 | 2 | 31 | 12 | 5 | 5 | 67 |
-| 90d | 2026-09-24 | 2 | 33 | 12 | 7 | 6 | 76 |
-| last180d | 2026-06-26 | 2 | 34 | 14 | 14 | 10 | 79 |
-| 360d | 2025-12-28 | 2 | 51 | 18 | 52 | 23 | 105 |
-| last720d | 2025-01-02 | 3 | 74 | 19 | 125 | 54 | 226 |
+| 30d | 2026-11-24 | 0 | 4 | 10 | 2 | 1 | 13 |
+| last60d | 2026-10-25 | 2 | 31 | 12 | 5 | 5 | 67 |
+| 90d | 2026-09-25 | 2 | 33 | 12 | 7 | 6 | 76 |
+| last180d | 2026-06-27 | 2 | 34 | 14 | 14 | 10 | 79 |
+| 360d | 2025-12-29 | 2 | 51 | 18 | 52 | 22 | 105 |
+| last720d | 2025-01-03 | 3 | 74 | 19 | 125 | 54 | 226 |
 
 ## Release assets
 
@@ -71,4 +81,4 @@ Install metadata for paru lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:46:50Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:11:19Z._
