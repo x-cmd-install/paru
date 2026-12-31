@@ -26,13 +26,13 @@ Total: **16,418** lines of code across **46** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.2 / 10**
+Overall score: **4.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 4/12 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,193 · **Forks**: 341 · **Open issues**: 1,094 · **Contributors**: 135
+- **Stars**: 9,195 · **Forks**: 341 · **Open issues**: 1,094 · **Contributors**: 135
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 4 | 10 | 1 | 3 | 4 |
-| last60d | 2026-10-31 | 1 | 24 | 12 | 5 | 6 | 44 |
-| 90d | 2026-10-01 | 2 | 32 | 12 | 7 | 8 | 74 |
-| last180d | 2026-07-03 | 2 | 34 | 14 | 14 | 12 | 79 |
-| 360d | 2026-01-04 | 2 | 50 | 18 | 52 | 24 | 104 |
-| last720d | 2025-01-09 | 3 | 74 | 19 | 124 | 56 | 226 |
+| 30d | 2026-12-01 | 0 | 2 | 10 | 0 | 3 | 4 |
+| last60d | 2026-11-01 | 1 | 23 | 12 | 5 | 6 | 44 |
+| 90d | 2026-10-02 | 2 | 31 | 12 | 7 | 8 | 74 |
+| last180d | 2026-07-04 | 2 | 34 | 14 | 14 | 12 | 79 |
+| 360d | 2026-01-05 | 2 | 50 | 18 | 52 | 24 | 104 |
+| last720d | 2025-01-10 | 3 | 74 | 19 | 124 | 56 | 226 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for paru lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:41:31Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:34:50Z._
