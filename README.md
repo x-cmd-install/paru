@@ -14,11 +14,11 @@ x install paru
 
 ## Code insight
 
-Total: **16,418** lines of code across **46** files in the top 5 languages.
+Total: **16,939** lines of code across **46** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 16,127 | 44 | 1,911 | 35 |
+| Rust | 16,648 | 44 | 1,934 | 35 |
 | Bash | 92 | 12 | 27 | 3 |
 | Toml | 69 | 6 | 8 | 3 |
 | Bitbake | 64 | 36 | 13 | 4 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.2.1` (2026-11-17)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2027-01-02
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 9,196 · **Forks**: 342 · **Open issues**: 1,094 · **Contributors**: 135
+- **Stars**: 9,198 · **Forks**: 343 · **Open issues**: 1,094 · **Contributors**: 135
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 286 · **Open PRs**: 24 · **Closed issues**: 992 · **Open issues**: 102 · **Commits**: 1444
+- **Releases**: 39 · **Merged PRs**: 288 · **Open PRs**: 23 · **Closed issues**: 993 · **Open issues**: 101 · **Commits**: 1456
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 2 | 11 | 0 | 3 | 4 |
-| last60d | 2026-11-02 | 1 | 23 | 13 | 5 | 6 | 44 |
-| 90d | 2026-10-03 | 2 | 31 | 13 | 6 | 8 | 74 |
-| last180d | 2026-07-05 | 2 | 34 | 14 | 14 | 12 | 79 |
-| 360d | 2026-01-06 | 2 | 50 | 19 | 51 | 24 | 104 |
-| last720d | 2025-01-11 | 3 | 74 | 20 | 124 | 56 | 226 |
+| 30d | 2026-12-03 | 0 | 4 | 10 | 0 | 3 | 4 |
+| last60d | 2026-11-03 | 1 | 25 | 12 | 4 | 5 | 44 |
+| 90d | 2026-10-04 | 2 | 33 | 12 | 6 | 8 | 84 |
+| last180d | 2026-07-06 | 2 | 36 | 13 | 14 | 12 | 89 |
+| 360d | 2026-01-07 | 2 | 51 | 18 | 51 | 24 | 114 |
+| last720d | 2025-01-12 | 3 | 76 | 19 | 123 | 56 | 238 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for paru lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:01:16Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:32:23Z._
